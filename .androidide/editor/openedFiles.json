@@ -1,0 +1,65 @@
+{
+  "allFiles": [
+    {
+      "file": "/storage/emulated/0/AndroidIDEProjects/Device Monitor/app/src/main/AndroidManifest.xml",
+      "selection": {
+        "end": {
+          "column": 0,
+          "index": 1993,
+          "line": 56
+        },
+        "start": {
+          "column": 0,
+          "index": 1993,
+          "line": 56
+        }
+      }
+    },
+    {
+      "file": "/storage/emulated/0/AndroidIDEProjects/Device Monitor/app/src/main/res/layout/activity_main.xml",
+      "selection": {
+        "end": {
+          "column": 0,
+          "index": 25293,
+          "line": 616
+        },
+        "start": {
+          "column": 0,
+          "index": 0,
+          "line": 0
+        }
+      }
+    },
+    {
+      "file": "/storage/emulated/0/AndroidIDEProjects/Device Monitor/app/src/main/java/com/example/devicemonitor/FloatingGameService.java",
+      "selection": {
+        "end": {
+          "column": 0,
+          "index": 35405,
+          "line": 919
+        },
+        "start": {
+          "column": 0,
+          "index": 35405,
+          "line": 919
+        }
+      }
+    },
+    {
+      "file": "/storage/emulated/0/AndroidIDEProjects/Device Monitor/app/src/main/java/com/example/devicemonitor/SessionLog.java",
+      "selection": {
+        "end": {
+          "column": 0,
+          "index": 9522,
+          "line": 279
+        },
+        "start": {
+          "column": 0,
+          "index": 9522,
+          "line": 279
+        }
+      }
+    }
+  ],
+  "selectedFile": "/storage/emulated/0/AndroidIDEProjects/Device Monitor/app/src/main/res/layout/activity_main.xml"
+}
